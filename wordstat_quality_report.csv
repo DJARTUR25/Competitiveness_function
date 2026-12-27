@@ -1,0 +1,901 @@
+﻿model,query_type,expected_months,observed_months,zero_months,missing_months,phrase,coverage_status
+Acer Super ZX,buy,12,8,0,4,купить Acer Super ZX,partial_1_8
+Acer Super ZX,total,12,9,0,3,Acer Super ZX,partial_9_11
+Acer Super ZX 5G,buy,12,0,0,12,купить Acer Super ZX 5G,no_data
+Acer Super ZX 5G,total,12,3,0,9,Acer Super ZX 5G,partial_1_8
+Ai+ Nova 5G,buy,12,6,0,6,купить Ai+ Nova 5G,partial_1_8
+Ai+ Nova 5G,total,12,6,0,6,Ai+ Nova 5G,partial_1_8
+Ai+ Pulse,buy,12,0,0,12,купить Ai+ Pulse,no_data
+Ai+ Pulse,total,12,12,0,0,Ai+ Pulse,complete
+Alcatel V3 Classic,buy,12,0,0,12,купить Alcatel V3 Classic,no_data
+Alcatel V3 Classic,total,12,0,0,12,Alcatel V3 Classic,no_data
+Alcatel V3 Pro,buy,12,1,0,11,купить Alcatel V3 Pro,partial_1_8
+Alcatel V3 Pro,total,12,6,0,6,Alcatel V3 Pro,partial_1_8
+Alcatel V3 Ultra,buy,12,4,0,8,купить Alcatel V3 Ultra,partial_1_8
+Alcatel V3 Ultra,total,12,8,0,4,Alcatel V3 Ultra,partial_1_8
+Apple iPhone 15,buy,12,12,0,0,купить Apple iPhone 15,complete
+Apple iPhone 15,total,12,12,0,0,Apple iPhone 15,complete
+Apple iPhone 15 Plus,buy,12,12,0,0,купить Apple iPhone 15 Plus,complete
+Apple iPhone 15 Plus,total,12,12,0,0,Apple iPhone 15 Plus,complete
+Apple iPhone 15 Pro,buy,12,12,0,0,купить Apple iPhone 15 Pro,complete
+Apple iPhone 15 Pro,total,12,12,0,0,Apple iPhone 15 Pro,complete
+Apple iPhone 16,buy,12,12,0,0,купить Apple iPhone 16,complete
+Apple iPhone 16,total,12,12,0,0,Apple iPhone 16,complete
+Apple iPhone 16 Plus,buy,12,12,0,0,купить Apple iPhone 16 Plus,complete
+Apple iPhone 16 Plus,total,12,12,0,0,Apple iPhone 16 Plus,complete
+Apple iPhone 16 Pro,buy,12,12,0,0,купить Apple iPhone 16 Pro,complete
+Apple iPhone 16 Pro,total,12,12,0,0,Apple iPhone 16 Pro,complete
+Apple iPhone 16 Pro Max,buy,12,12,0,0,купить Apple iPhone 16 Pro Max,complete
+Apple iPhone 16 Pro Max,total,12,12,0,0,Apple iPhone 16 Pro Max,complete
+Apple iPhone 16e,buy,12,11,0,1,купить Apple iPhone 16e,partial_9_11
+Apple iPhone 16e,total,12,12,0,0,Apple iPhone 16e,complete
+Apple iPhone 17,buy,12,8,0,4,купить Apple iPhone 17,partial_1_8
+Apple iPhone 17,total,12,12,0,0,Apple iPhone 17,complete
+Apple iPhone 17 Pro,buy,12,5,0,7,купить Apple iPhone 17 Pro,partial_1_8
+Apple iPhone 17 Pro,total,12,12,0,0,Apple iPhone 17 Pro,complete
+Apple iPhone 17 Pro Max,buy,12,5,0,7,купить Apple iPhone 17 Pro Max,partial_1_8
+Apple iPhone 17 Pro Max,total,12,12,0,0,Apple iPhone 17 Pro Max,complete
+Apple iPhone Air,buy,12,4,0,8,купить Apple iPhone Air,partial_1_8
+Apple iPhone Air,total,12,12,0,0,Apple iPhone Air,complete
+BlackZone F29 Pro,buy,12,0,0,12,купить BlackZone F29 Pro,no_data
+BlackZone F29 Pro,total,12,0,0,12,BlackZone F29 Pro,no_data
+BlackZone S25 Ultra Maxx,buy,12,0,0,12,купить BlackZone S25 Ultra Maxx,no_data
+BlackZone S25 Ultra Maxx,total,12,0,0,12,BlackZone S25 Ultra Maxx,no_data
+CMF Phone 1,buy,12,12,0,0,купить CMF Phone 1,complete
+CMF Phone 1,total,12,12,0,0,CMF Phone 1,complete
+CMF Phone 2 Pro,buy,12,9,0,3,купить CMF Phone 2 Pro,partial_9_11
+CMF Phone 2 Pro,total,12,12,0,0,CMF Phone 2 Pro,complete
+CMF Phone 2 Pro 5G,buy,12,0,0,12,купить CMF Phone 2 Pro 5G,no_data
+CMF Phone 2 Pro 5G,total,12,8,0,4,CMF Phone 2 Pro 5G,partial_1_8
+CMG Phone (1),total,12,12,0,0,CMG Phone 1,complete
+Google Pixel 10 5G,buy,12,0,0,12,купить Google Pixel 10 5G,no_data
+Google Pixel 10 5G,total,12,4,0,8,Google Pixel 10 5G,partial_1_8
+Google Pixel 10 Pro,buy,12,12,0,0,купить Google Pixel 10 Pro,complete
+Google Pixel 10 Pro,total,12,12,0,0,Google Pixel 10 Pro,complete
+Google Pixel 10 Pro Fold,buy,12,5,0,7,купить Google Pixel 10 Pro Fold,partial_1_8
+Google Pixel 10 Pro Fold,total,12,12,0,0,Google Pixel 10 Pro Fold,complete
+Google Pixel 10 Pro XL,buy,12,6,0,6,купить Google Pixel 10 Pro XL,partial_1_8
+Google Pixel 10 Pro XL,total,12,12,0,0,Google Pixel 10 Pro XL,complete
+Google Pixel 8,buy,12,12,0,0,купить Google Pixel 8,complete
+Google Pixel 8,total,12,12,0,0,Google Pixel 8,complete
+Google Pixel 8 Pro,buy,12,12,0,0,купить Google Pixel 8 Pro,complete
+Google Pixel 8 Pro,total,12,12,0,0,Google Pixel 8 Pro,complete
+Google Pixel 8A,buy,12,12,0,0,купить Google Pixel 8A,complete
+Google Pixel 8A,total,12,12,0,0,Google Pixel 8A,complete
+Google Pixel 9 Pro Fold,buy,12,12,0,0,купить Google Pixel 9 Pro Fold,complete
+Google Pixel 9 Pro Fold,total,12,12,0,0,Google Pixel 9 Pro Fold,complete
+Google Pixel 9 Pro XL,buy,12,12,0,0,купить Google Pixel 9 Pro XL,complete
+Google Pixel 9 Pro XL,total,12,12,0,0,Google Pixel 9 Pro XL,complete
+Google Pixel 9A,buy,12,12,0,0,купить Google Pixel 9A,complete
+Google Pixel 9A,total,12,12,0,0,Google Pixel 9A,complete
+HMD Crest,buy,12,4,0,8,купить HMD Crest,partial_1_8
+HMD Crest,total,12,12,0,0,HMD Crest,complete
+HMD Crest Max,buy,12,3,0,9,купить HMD Crest Max,partial_1_8
+HMD Crest Max,total,12,9,0,3,HMD Crest Max,partial_9_11
+HMD Fusion,buy,12,12,0,0,купить HMD Fusion,complete
+HMD Fusion,total,12,12,0,0,HMD Fusion,complete
+HMD Skyline 5G,buy,12,2,0,10,купить HMD Skyline 5G,partial_1_8
+HMD Skyline 5G,total,12,10,0,2,HMD Skyline 5G,partial_9_11
+HMD Vibe 5G,buy,12,1,0,11,купить HMD Vibe 5G,partial_1_8
+HMD Vibe 5G,total,12,1,0,11,HMD Vibe 5G,partial_1_8
+Honor 200 Lite,buy,12,12,0,0,купить Honor 200 Lite,complete
+Honor 200 Lite,total,12,12,0,0,Honor 200 Lite,complete
+Honor 200 Pro,buy,12,12,0,0,купить Honor 200 Pro,complete
+Honor 200 Pro,total,12,12,0,0,Honor 200 Pro,complete
+Honor X9c,buy,12,12,0,0,купить Honor X9c,complete
+Honor X9c,total,12,12,0,0,Honor X9c,complete
+Infinix GT 30 5G,buy,12,5,0,7,купить Infinix GT 30 5G,partial_1_8
+Infinix GT 30 5G,total,12,5,0,7,Infinix GT 30 5G,partial_1_8
+Infinix GT 30 Pro,buy,12,12,0,0,купить Infinix GT 30 Pro,complete
+Infinix GT 30 Pro,total,12,12,0,0,Infinix GT 30 Pro,complete
+Infinix GT 30 Pro 5G,buy,12,7,0,5,купить Infinix GT 30 Pro 5G,partial_1_8
+Infinix GT 30 Pro 5G,total,12,12,0,0,Infinix GT 30 Pro 5G,complete
+Infinix Hot 50 5G,buy,12,9,0,3,купить Infinix Hot 50 5G,partial_9_11
+Infinix Hot 50 5G,total,12,12,0,0,Infinix Hot 50 5G,complete
+Infinix Hot 60 5G,buy,12,6,0,6,купить Infinix Hot 60 5G,partial_1_8
+Infinix Hot 60 5G,total,12,12,0,0,Infinix Hot 60 5G,complete
+Infinix Hot 60i 5G,buy,12,2,0,10,купить Infinix Hot 60i 5G,partial_1_8
+Infinix Hot 60i 5G,total,12,5,0,7,Infinix Hot 60i 5G,partial_1_8
+Infinix Note 30 5G,buy,12,6,0,6,купить Infinix Note 30 5G,partial_1_8
+Infinix Note 30 5G,total,12,12,0,0,Infinix Note 30 5G,complete
+Infinix Note 40 5G,buy,12,12,0,0,купить Infinix Note 40 5G,complete
+Infinix Note 40 5G,total,12,12,0,0,Infinix Note 40 5G,complete
+Infinix Note 40 Pro 5G,buy,12,12,0,0,купить Infinix Note 40 Pro 5G,complete
+Infinix Note 40 Pro 5G,total,12,12,0,0,Infinix Note 40 Pro 5G,complete
+Infinix Note 40 Pro Plus 5G,buy,12,12,0,0,купить Infinix Note 40 Pro Plus 5G,complete
+Infinix Note 40 Pro Plus 5G,total,12,12,0,0,Infinix Note 40 Pro Plus 5G,complete
+Infinix Note 40 Pro Plus Racing Edition,buy,12,0,0,12,купить Infinix Note 40 Pro Plus Racing Edition,no_data
+Infinix Note 40 Pro Plus Racing Edition,total,12,2,0,10,Infinix Note 40 Pro Plus Racing Edition,partial_1_8
+Infinix Note 40 Pro Racing Edition,buy,12,9,0,3,купить Infinix Note 40 Pro Racing Edition,partial_9_11
+Infinix Note 40 Pro Racing Edition,total,12,12,0,0,Infinix Note 40 Pro Racing Edition,complete
+Infinix Note 40X 5G,buy,12,1,0,11,купить Infinix Note 40X 5G,partial_1_8
+Infinix Note 40X 5G,total,12,12,0,0,Infinix Note 40X 5G,complete
+Infinix Note 50X 5G,buy,12,7,0,5,купить Infinix Note 50X 5G,partial_1_8
+Infinix Note 50X 5G,total,12,10,0,2,Infinix Note 50X 5G,partial_9_11
+Infinix Note 50s 5G,buy,12,9,0,3,купить Infinix Note 50s 5G,partial_9_11
+Infinix Note 50s 5G,total,12,9,0,3,Infinix Note 50s 5G,partial_9_11
+Infinix Smart 10,buy,12,7,0,5,купить Infinix Smart 10,partial_1_8
+Infinix Smart 10,total,12,12,0,0,Infinix Smart 10,complete
+Infinix Smart 8,buy,12,12,0,0,купить Infinix Smart 8,complete
+Infinix Smart 8,total,12,12,0,0,Infinix Smart 8,complete
+Infinix Smart 8 Plus,buy,12,12,0,0,купить Infinix Smart 8 Plus,complete
+Infinix Smart 8 Plus,total,12,12,0,0,Infinix Smart 8 Plus,complete
+Infinix Smart 9 HD,buy,12,0,0,12,купить Infinix Smart 9 HD,no_data
+Infinix Smart 9 HD,total,12,12,0,0,Infinix Smart 9 HD,complete
+Infinix Zero 40 5G,buy,12,12,0,0,купить Infinix Zero 40 5G,complete
+Infinix Zero 40 5G,total,12,12,0,0,Infinix Zero 40 5G,complete
+Infinix Zero Flip 5G,buy,12,0,0,12,купить Infinix Zero Flip 5G,no_data
+Infinix Zero Flip 5G,total,12,11,0,1,Infinix Zero Flip 5G,partial_9_11
+Itel Zeno 20,buy,12,0,0,12,купить Itel Zeno 20,no_data
+Itel Zeno 20,total,12,3,0,9,Itel Zeno 20,partial_1_8
+LAVA Blaze Dragon 5G,buy,12,0,0,12,купить LAVA Blaze Dragon 5G,no_data
+LAVA Blaze Dragon 5G,total,12,1,0,11,LAVA Blaze Dragon 5G,partial_1_8
+Lava Agni 3 5G,buy,12,11,0,1,купить Lava Agni 3 5G,partial_9_11
+Lava Agni 3 5G,total,12,12,0,0,Lava Agni 3 5G,complete
+Lava Blaze 2 5G,buy,12,0,0,12,купить Lava Blaze 2 5G,no_data
+Lava Blaze 2 5G,total,12,0,0,12,Lava Blaze 2 5G,no_data
+Lava Blaze AMOLED 2,buy,12,2,0,10,купить Lava Blaze AMOLED 2,partial_1_8
+Lava Blaze AMOLED 2,total,12,2,0,10,Lava Blaze AMOLED 2,partial_1_8
+Lava Blaze Amoled,buy,12,0,0,12,купить Lava Blaze Amoled,no_data
+Lava Blaze Amoled,total,12,0,0,12,Lava Blaze Amoled,no_data
+Lava Blaze Curve 5G,buy,12,0,0,12,купить Lava Blaze Curve 5G,no_data
+Lava Blaze Curve 5G,total,12,1,0,11,Lava Blaze Curve 5G,partial_1_8
+Lava Blaze Duo,buy,12,0,0,12,купить Lava Blaze Duo,no_data
+Lava Blaze Duo,total,12,4,0,8,Lava Blaze Duo,partial_1_8
+Lava Blaze Pro 5G,buy,12,0,0,12,купить Lava Blaze Pro 5G,no_data
+Lava Blaze Pro 5G,total,12,1,0,11,Lava Blaze Pro 5G,partial_1_8
+Lava Blaze X 5G,buy,12,0,0,12,купить Lava Blaze X 5G,no_data
+Lava Blaze X 5G,total,12,0,0,12,Lava Blaze X 5G,no_data
+Lava Bold 5G,buy,12,0,0,12,купить Lava Bold 5G,no_data
+Lava Bold 5G,total,12,0,0,12,Lava Bold 5G,no_data
+Lava Bold N1,buy,12,0,0,12,купить Lava Bold N1,no_data
+Lava Bold N1,total,12,1,0,11,Lava Bold N1,partial_1_8
+Lava Bold N1 5G,buy,12,0,0,12,купить Lava Bold N1 5G,no_data
+Lava Bold N1 5G,total,12,2,0,10,Lava Bold N1 5G,partial_1_8
+Lava Bold N1 Lite,buy,12,0,0,12,купить Lava Bold N1 Lite,no_data
+Lava Bold N1 Lite,total,12,0,0,12,Lava Bold N1 Lite,no_data
+Lava Bold N1 Pro,buy,12,0,0,12,купить Lava Bold N1 Pro,no_data
+Lava Bold N1 Pro,total,12,2,0,10,Lava Bold N1 Pro,partial_1_8
+Lava O1,buy,12,0,0,12,купить Lava O1,no_data
+Lava O1,total,12,0,0,12,Lava O1,no_data
+Lava O3,buy,12,0,0,12,купить Lava O3,no_data
+Lava O3,total,12,0,0,12,Lava O3,no_data
+Lava O3 Pro,buy,12,0,0,12,купить Lava O3 Pro,no_data
+Lava O3 Pro,total,12,0,0,12,Lava O3 Pro,no_data
+Lava Play Ultra 5G,buy,12,0,0,12,купить Lava Play Ultra 5G,no_data
+Lava Play Ultra 5G,total,12,1,0,11,Lava Play Ultra 5G,partial_1_8
+Lava Shark,buy,12,0,0,12,купить Lava Shark,no_data
+Lava Shark,total,12,12,0,0,Lava Shark,complete
+Lava Shark 2,buy,12,0,0,12,купить Lava Shark 2,no_data
+Lava Shark 2,total,12,1,0,11,Lava Shark 2,partial_1_8
+Lava Shark 5G,buy,12,0,0,12,купить Lava Shark 5G,no_data
+Lava Shark 5G,total,12,0,0,12,Lava Shark 5G,no_data
+Lava Storm Lite 5G,buy,12,0,0,12,купить Lava Storm Lite 5G,no_data
+Lava Storm Lite 5G,total,12,1,0,11,Lava Storm Lite 5G,partial_1_8
+Lava Storm Play 5G,buy,12,0,0,12,купить Lava Storm Play 5G,no_data
+Lava Storm Play 5G,total,12,2,0,10,Lava Storm Play 5G,partial_1_8
+Lava Yuva 4,buy,12,0,0,12,купить Lava Yuva 4,no_data
+Lava Yuva 4,total,12,0,0,12,Lava Yuva 4,no_data
+Lava Yuva Smart,buy,12,2,0,10,купить Lava Yuva Smart,partial_1_8
+Lava Yuva Smart,total,12,3,0,9,Lava Yuva Smart,partial_1_8
+Lava Yuva Smart 2,buy,12,0,0,12,купить Lava Yuva Smart 2,no_data
+Lava Yuva Smart 2,total,12,0,0,12,Lava Yuva Smart 2,no_data
+Lava Yuva Star 2,buy,12,0,0,12,купить Lava Yuva Star 2,no_data
+Lava Yuva Star 2,total,12,1,0,11,Lava Yuva Star 2,partial_1_8
+MOTOROLA Razr 60 Swarovski,buy,12,9,0,3,купить Motorola Razr 60,partial_9_11
+MOTOROLA Razr 60 Swarovski,total,12,12,0,0,Motorola Razr 60,complete
+Motorola Edge 40 Neo,buy,12,12,0,0,купить Motorola Edge 40 Neo,complete
+Motorola Edge 40 Neo,total,12,12,0,0,Motorola Edge 40 Neo,complete
+Motorola Edge 50 Fusion,buy,12,12,0,0,купить Motorola Edge 50 Fusion,complete
+Motorola Edge 50 Fusion,total,12,12,0,0,Motorola Edge 50 Fusion,complete
+Motorola Edge 50 Pro,buy,12,12,0,0,купить Motorola Edge 50 Pro,complete
+Motorola Edge 50 Pro,total,12,12,0,0,Motorola Edge 50 Pro,complete
+Motorola Edge 50 Ultra 5G,buy,12,0,0,12,купить Motorola Edge 50 Ultra 5G,no_data
+Motorola Edge 50 Ultra 5G,total,12,6,0,6,Motorola Edge 50 Ultra 5G,partial_1_8
+Motorola Edge 60 5G,buy,12,0,0,12,купить Motorola Edge 60 5G,no_data
+Motorola Edge 60 5G,total,12,7,0,5,Motorola Edge 60 5G,partial_1_8
+Motorola Edge 60 Fusion,buy,12,9,0,3,купить Motorola Edge 60 Fusion,partial_9_11
+Motorola Edge 60 Fusion,total,12,11,0,1,Motorola Edge 60 Fusion,partial_9_11
+Motorola Edge 60 Fusion 5G,buy,12,0,0,12,купить Motorola Edge 60 Fusion 5G,no_data
+Motorola Edge 60 Fusion 5G,total,12,1,0,11,Motorola Edge 60 Fusion 5G,partial_1_8
+Motorola Edge 60 Pro,buy,12,10,0,2,купить Motorola Edge 60 Pro,partial_9_11
+Motorola Edge 60 Pro,total,12,12,0,0,Motorola Edge 60 Pro,complete
+Motorola Edge 60 Stylus,buy,12,9,0,3,купить Motorola Edge 60 Stylus,partial_9_11
+Motorola Edge 60 Stylus,total,12,10,0,2,Motorola Edge 60 Stylus,partial_9_11
+Motorola Moto Edge 50 Neo,buy,12,4,0,8,купить Motorola Moto Edge 50 Neo,partial_1_8
+Motorola Moto Edge 50 Neo,total,12,12,0,0,Motorola Moto Edge 50 Neo,complete
+Motorola Moto G04,buy,12,3,0,9,купить Motorola Moto G04,partial_1_8
+Motorola Moto G04,total,12,12,0,0,Motorola Moto G04,complete
+Motorola Moto G04s,buy,12,1,0,11,купить Motorola Moto G04s,partial_1_8
+Motorola Moto G04s,total,12,11,0,1,Motorola Moto G04s,partial_9_11
+Motorola Moto G05,buy,12,0,0,12,купить Motorola Moto G05,no_data
+Motorola Moto G05,total,12,12,0,0,Motorola Moto G05,complete
+Motorola Moto G06 Power,buy,12,0,0,12,купить Motorola Moto G06 Power,no_data
+Motorola Moto G06 Power,total,12,4,0,8,Motorola Moto G06 Power,partial_1_8
+Motorola Moto G24 Power,buy,12,5,0,7,купить Motorola Moto G24 Power,partial_1_8
+Motorola Moto G24 Power,total,12,12,0,0,Motorola Moto G24 Power,complete
+Motorola Moto G34 5G,buy,12,1,0,11,купить Motorola Moto G34 5G,partial_1_8
+Motorola Moto G34 5G,total,12,12,0,0,Motorola Moto G34 5G,complete
+Motorola Moto G35 5G,buy,12,8,0,4,купить Motorola Moto G35 5G,partial_1_8
+Motorola Moto G35 5G,total,12,12,0,0,Motorola Moto G35 5G,complete
+Motorola Moto G45 5G,buy,12,0,0,12,купить Motorola Moto G45 5G,no_data
+Motorola Moto G45 5G,total,12,2,0,10,Motorola Moto G45 5G,partial_1_8
+Motorola Moto G54 5G,buy,12,5,0,7,купить Motorola Moto G54 5G,partial_1_8
+Motorola Moto G54 5G,total,12,12,0,0,Motorola Moto G54 5G,complete
+Motorola Moto G64 5G,buy,12,2,0,10,купить Motorola Moto G64 5G,partial_1_8
+Motorola Moto G64 5G,total,12,5,0,7,Motorola Moto G64 5G,partial_1_8
+Motorola Moto G67 Power 5G,buy,12,0,0,12,купить Motorola Moto G67 Power 5G,no_data
+Motorola Moto G67 Power 5G,total,12,2,0,10,Motorola Moto G67 Power 5G,partial_1_8
+Motorola Moto G84 5G,buy,12,10,0,2,купить Motorola Moto G84 5G,partial_9_11
+Motorola Moto G84 5G,total,12,12,0,0,Motorola Moto G84 5G,complete
+Motorola Moto G85 5G,buy,12,10,0,2,купить Motorola Moto G85 5G,partial_9_11
+Motorola Moto G85 5G,total,12,12,0,0,Motorola Moto G85 5G,complete
+Motorola Moto G86 Power 5G,buy,12,0,0,12,купить Motorola Moto G86 Power 5G,no_data
+Motorola Moto G86 Power 5G,total,12,7,0,5,Motorola Moto G86 Power 5G,partial_1_8
+Motorola Moto G96 5G,buy,12,3,0,9,купить Motorola Moto G96 5G,partial_1_8
+Motorola Moto G96 5G,total,12,5,0,7,Motorola Moto G96 5G,partial_1_8
+Motorola Razr 40,buy,12,12,0,0,купить Motorola Razr 40,complete
+Motorola Razr 40,total,12,12,0,0,Motorola Razr 40,complete
+Motorola Razr 50,buy,12,12,0,0,купить Motorola Razr 50,complete
+Motorola Razr 50,total,12,12,0,0,Motorola Razr 50,complete
+Motorola Razr 50 Ultra,buy,12,12,0,0,купить Motorola Razr 50 Ultra,complete
+Motorola Razr 50 Ultra,total,12,12,0,0,Motorola Razr 50 Ultra,complete
+Motorola Razr 60 5G,buy,12,0,0,12,купить Motorola Razr 60 5G,no_data
+Motorola Razr 60 5G,total,12,2,0,10,Motorola Razr 60 5G,partial_1_8
+Motorola Razr 60 Ultra,buy,12,9,0,3,купить Motorola Razr 60 Ultra,partial_9_11
+Motorola Razr 60 Ultra,total,12,12,0,0,Motorola Razr 60 Ultra,complete
+Nothing Phone 2a,buy,12,12,0,0,купить Nothing Phone 2a,complete
+Nothing Phone 2a,total,12,12,0,0,Nothing Phone 2a,complete
+Nothing Phone 2a Plus,buy,12,12,0,0,купить Nothing Phone 2a Plus,complete
+Nothing Phone 2a Plus,total,12,12,0,0,Nothing Phone 2a Plus,complete
+Nothing Phone 3,buy,12,12,0,0,купить Nothing Phone 3,complete
+Nothing Phone 3,total,12,12,0,0,Nothing Phone 3,complete
+Nothing Phone 3 5G,buy,12,0,0,12,купить Nothing Phone 3 5G,no_data
+Nothing Phone 3 5G,total,12,6,0,6,Nothing Phone 3 5G,partial_1_8
+Nothing Phone 3a,buy,12,11,0,1,купить Nothing Phone 3a,partial_9_11
+Nothing Phone 3a,total,12,12,0,0,Nothing Phone 3a,complete
+Nothing Phone 3a Lite,buy,12,3,0,9,купить Nothing Phone 3a Lite,partial_1_8
+Nothing Phone 3a Lite,total,12,3,0,9,Nothing Phone 3a Lite,partial_1_8
+Nothing Phone 3a Pro,buy,12,11,0,1,купить Nothing Phone 3a Pro,partial_9_11
+Nothing Phone 3a Pro,total,12,12,0,0,Nothing Phone 3a Pro,complete
+OPPO A38,buy,12,12,0,0,купить OPPO A38,complete
+OPPO A38,total,12,12,0,0,OPPO A38,complete
+OPPO A3x 4G,buy,12,0,0,12,купить OPPO A3x 4G,no_data
+OPPO A3x 4G,total,12,12,0,0,OPPO A3x 4G,complete
+OPPO A3x 5G,buy,12,0,0,12,купить OPPO A3x 5G,no_data
+OPPO A3x 5G,total,12,12,0,0,OPPO A3x 5G,complete
+OPPO A5,buy,12,6,0,6,купить OPPO A5 смартфон,partial_1_8
+OPPO A5,total,12,12,0,0,OPPO A5 смартфон,complete
+OPPO A58 4G,buy,12,0,0,12,купить OPPO A58 4G,no_data
+OPPO A58 4G,total,12,12,0,0,OPPO A58 4G,complete
+OPPO A59 5G,buy,12,0,0,12,купить OPPO A59 5G,no_data
+OPPO A59 5G,total,12,7,0,5,OPPO A59 5G,partial_1_8
+OPPO A79 5G,buy,12,1,0,11,купить OPPO A79 5G,partial_1_8
+OPPO A79 5G,total,12,12,0,0,OPPO A79 5G,complete
+OPPO F27,buy,12,8,0,4,купить OPPO F27,partial_1_8
+OPPO F27,total,12,12,0,0,OPPO F27,complete
+OPPO F27 5G,buy,12,0,0,12,купить OPPO F27 5G,no_data
+OPPO F27 5G,total,12,12,0,0,OPPO F27 5G,complete
+OPPO K12x,buy,12,8,0,4,купить OPPO K12x,partial_1_8
+OPPO K12x,total,12,12,0,0,OPPO K12x,complete
+OPPO K12x 5G,buy,12,2,0,10,купить OPPO K12x 5G,partial_1_8
+OPPO K12x 5G,total,12,10,0,2,OPPO K12x 5G,partial_9_11
+OPPO K13x 5G,buy,12,2,0,10,купить OPPO K13x 5G,partial_1_8
+OPPO K13x 5G,total,12,7,0,5,OPPO K13x 5G,partial_1_8
+OPPO Reno 11,buy,12,12,0,0,купить OPPO Reno 11,complete
+OPPO Reno 11,total,12,12,0,0,OPPO Reno 11,complete
+OPPO Reno 12 5G,buy,12,12,0,0,купить OPPO Reno 12 5G,complete
+OPPO Reno 12 5G,total,12,12,0,0,OPPO Reno 12 5G,complete
+OPPO Reno 12 Pro 5G,buy,12,12,0,0,купить OPPO Reno 12 Pro 5G,complete
+OPPO Reno 12 Pro 5G,total,12,12,0,0,OPPO Reno 12 Pro 5G,complete
+OPPO Reno 13 5G,buy,12,12,0,0,купить OPPO Reno 13 5G,complete
+OPPO Reno 13 5G,total,12,12,0,0,OPPO Reno 13 5G,complete
+OPPO Reno 13 Pro 5G,buy,12,12,0,0,купить OPPO Reno 13 Pro 5G,complete
+OPPO Reno 13 Pro 5G,total,12,12,0,0,OPPO Reno 13 Pro 5G,complete
+OPPO Reno 14 5G,buy,12,6,0,6,купить OPPO Reno 14 5G,partial_1_8
+OPPO Reno 14 5G,total,12,12,0,0,OPPO Reno 14 5G,complete
+OPPO Reno 14 Pro 5G,buy,12,7,0,5,купить OPPO Reno 14 Pro 5G,partial_1_8
+OPPO Reno 14 Pro 5G,total,12,11,0,1,OPPO Reno 14 Pro 5G,partial_9_11
+OnePlus 12,buy,12,12,0,0,купить OnePlus 12,complete
+OnePlus 12,total,12,12,0,0,OnePlus 12,complete
+OnePlus 12R,buy,12,12,0,0,купить OnePlus 12R,complete
+OnePlus 12R,total,12,12,0,0,OnePlus 12R,complete
+OnePlus 13,buy,12,12,0,0,купить OnePlus 13,complete
+OnePlus 13,total,12,12,0,0,OnePlus 13,complete
+OnePlus 13R,buy,12,12,0,0,купить OnePlus 13R,complete
+OnePlus 13R,total,12,12,0,0,OnePlus 13R,complete
+OnePlus 13R 5G,buy,12,0,0,12,купить OnePlus 13R 5G,no_data
+OnePlus 13R 5G,total,12,12,0,0,OnePlus 13R 5G,complete
+OnePlus 13s,buy,12,9,0,3,купить OnePlus 13s,partial_9_11
+OnePlus 13s,total,12,9,0,3,OnePlus 13s,partial_9_11
+OnePlus 13s 5G,buy,12,0,0,12,купить OnePlus 13s 5G,no_data
+OnePlus 13s 5G,total,12,7,0,5,OnePlus 13s 5G,partial_1_8
+OnePlus Nord 3 5G,buy,12,12,0,0,купить OnePlus Nord 3 5G,complete
+OnePlus Nord 3 5G,total,12,12,0,0,OnePlus Nord 3 5G,complete
+OnePlus Nord 4 5G,buy,12,12,0,0,купить OnePlus Nord 4 5G,complete
+OnePlus Nord 4 5G,total,12,12,0,0,OnePlus Nord 4 5G,complete
+OnePlus Nord 5,buy,12,12,0,0,купить OnePlus Nord 5,complete
+OnePlus Nord 5,total,12,12,0,0,OnePlus Nord 5,complete
+OnePlus Nord CE 4 5G,buy,12,9,0,3,купить OnePlus Nord CE 4 5G,partial_9_11
+OnePlus Nord CE 4 5G,total,12,12,0,0,OnePlus Nord CE 4 5G,complete
+OnePlus Nord CE 4 Lite 5G,buy,12,9,0,3,купить OnePlus Nord CE 4 Lite 5G,partial_9_11
+OnePlus Nord CE 4 Lite 5G,total,12,12,0,0,OnePlus Nord CE 4 Lite 5G,complete
+OnePlus Nord CE 5 5G,buy,12,0,0,12,купить OnePlus Nord CE 5 5G,no_data
+OnePlus Nord CE 5 5G,total,12,5,0,7,OnePlus Nord CE 5 5G,partial_1_8
+OnePlus Open 5G Apex Edition,buy,12,0,0,12,купить OnePlus Open 5G Apex Edition,no_data
+OnePlus Open 5G Apex Edition,total,12,0,0,12,OnePlus Open 5G Apex Edition,no_data
+Oppo A18,buy,12,12,0,0,купить Oppo A18,complete
+Oppo A18,total,12,12,0,0,Oppo A18,complete
+Oppo A3 5G 2024,buy,12,0,0,12,купить Oppo A3 5G 2024,no_data
+Oppo A3 5G 2024,total,12,0,0,12,Oppo A3 5G 2024,no_data
+Oppo A3 Pro 5G,buy,12,5,0,7,купить Oppo A3 Pro 5G,partial_1_8
+Oppo A3 Pro 5G,total,12,12,0,0,Oppo A3 Pro 5G,complete
+Oppo A5 Pro 5G,buy,12,10,0,2,купить Oppo A5 Pro 5G,partial_9_11
+Oppo A5 Pro 5G,total,12,12,0,0,Oppo A5 Pro 5G,complete
+Oppo A5x 4G,buy,12,0,0,12,купить Oppo A5x 4G,no_data
+Oppo A5x 4G,total,12,7,0,5,Oppo A5x 4G,partial_1_8
+Oppo A5x 5G,buy,12,6,0,6,купить Oppo A5x 5G,partial_1_8
+Oppo A5x 5G,total,12,8,0,4,Oppo A5x 5G,partial_1_8
+Oppo A78 4G,buy,12,12,0,0,купить Oppo A78 4G,complete
+Oppo A78 4G,total,12,12,0,0,Oppo A78 4G,complete
+Oppo F25 Pro 5G,buy,12,2,0,10,купить Oppo F25 Pro 5G,partial_1_8
+Oppo F25 Pro 5G,total,12,8,0,4,Oppo F25 Pro 5G,partial_1_8
+Oppo F27 Pro Plus 5G,buy,12,0,0,12,купить Oppo F27 Pro Plus 5G,no_data
+Oppo F27 Pro Plus 5G,total,12,0,0,12,Oppo F27 Pro Plus 5G,no_data
+Oppo F29,buy,12,8,0,4,купить Oppo F29,partial_1_8
+Oppo F29,total,12,10,0,2,Oppo F29,partial_9_11
+Oppo F29 Pro,buy,12,3,0,9,купить Oppo F29 Pro,partial_1_8
+Oppo F29 Pro,total,12,12,0,0,Oppo F29 Pro,complete
+Oppo F29 Pro 5G,buy,12,2,0,10,купить Oppo F29 Pro 5G,partial_1_8
+Oppo F29 Pro 5G,total,12,9,0,3,Oppo F29 Pro 5G,partial_9_11
+Oppo F31 5G,buy,12,0,0,12,купить Oppo F31 5G,no_data
+Oppo F31 5G,total,12,4,0,8,Oppo F31 5G,partial_1_8
+Oppo F31 Pro 5G,buy,12,0,0,12,купить Oppo F31 Pro 5G,no_data
+Oppo F31 Pro 5G,total,12,4,0,8,Oppo F31 Pro 5G,partial_1_8
+Oppo F31 Pro Plus 5G,buy,12,1,0,11,купить Oppo F31 Pro Plus 5G,partial_1_8
+Oppo F31 Pro Plus 5G,total,12,2,0,10,Oppo F31 Pro Plus 5G,partial_1_8
+Oppo Find X8 5G,buy,12,0,0,12,купить Oppo Find X8 5G,no_data
+Oppo Find X8 5G,total,12,12,0,0,Oppo Find X8 5G,complete
+Oppo K13,buy,12,9,0,3,купить Oppo K13,partial_9_11
+Oppo K13,total,12,12,0,0,Oppo K13,complete
+Oppo K13 Turbo,buy,12,6,0,6,купить Oppo K13 Turbo,partial_1_8
+Oppo K13 Turbo,total,12,9,0,3,Oppo K13 Turbo,partial_9_11
+Oppo K13 Turbo Pro,buy,12,6,0,6,купить Oppo K13 Turbo Pro,partial_1_8
+Oppo K13 Turbo Pro,total,12,7,0,5,Oppo K13 Turbo Pro,partial_1_8
+Oppo Reno 14 5G Diwali Edition,buy,12,0,0,12,купить Oppo Reno 14 5G Diwali Edition,no_data
+Oppo Reno 14 5G Diwali Edition,total,12,3,0,9,Oppo Reno 14 5G Diwali Edition,partial_1_8
+POCO C71,buy,12,9,0,3,купить POCO C71,partial_9_11
+POCO C71,total,12,12,0,0,POCO C71,complete
+Peace Honor 30,buy,12,0,0,12,купить Peace Honor 30,no_data
+Peace Honor 30,total,12,0,0,12,Peace Honor 30,no_data
+Peace Mini 4,buy,12,0,0,12,купить Peace Mini 4,no_data
+Peace Mini 4,total,12,0,0,12,Peace Mini 4,no_data
+Peace Mini 5,buy,12,0,0,12,купить Peace Mini 5,no_data
+Peace Mini 5,total,12,0,0,12,Peace Mini 5,no_data
+Peace Mini 6,buy,12,0,0,12,купить Peace Mini 6,no_data
+Peace Mini 6,total,12,0,0,12,Peace Mini 6,no_data
+Poco C51,buy,12,12,0,0,купить Poco C51,complete
+Poco C51,total,12,12,0,0,Poco C51,complete
+Poco C65,buy,12,12,0,0,купить Poco C65,complete
+Poco C65,total,12,12,0,0,Poco C65,complete
+Poco C75 5G,buy,12,8,0,4,купить Poco C75 5G,partial_1_8
+Poco C75 5G,total,12,12,0,0,Poco C75 5G,complete
+Poco F6 5G,buy,12,12,0,0,купить Poco F6 5G,complete
+Poco F6 5G,total,12,12,0,0,Poco F6 5G,complete
+Poco F6 Deadpool Limited Edition,buy,12,3,0,9,купить Poco F6 Deadpool Limited Edition,partial_1_8
+Poco F6 Deadpool Limited Edition,total,12,8,0,4,Poco F6 Deadpool Limited Edition,partial_1_8
+Poco F7 5G,buy,12,7,0,5,купить Poco F7 5G,partial_1_8
+Poco F7 5G,total,12,12,0,0,Poco F7 5G,complete
+Poco M6 5G,buy,12,12,0,0,купить Poco M6 5G,complete
+Poco M6 5G,total,12,12,0,0,Poco M6 5G,complete
+Poco M6 Plus 5G,buy,12,7,0,5,купить Poco M6 Plus 5G,partial_1_8
+Poco M6 Plus 5G,total,12,12,0,0,Poco M6 Plus 5G,complete
+Poco M6 Pro 5G,buy,12,12,0,0,купить Poco M6 Pro 5G,complete
+Poco M6 Pro 5G,total,12,12,0,0,Poco M6 Pro 5G,complete
+Poco M7 5G,buy,12,12,0,0,купить Poco M7 5G,complete
+Poco M7 5G,total,12,12,0,0,Poco M7 5G,complete
+Poco M7 Plus 5G,buy,12,5,0,7,купить Poco M7 Plus 5G,partial_1_8
+Poco M7 Plus 5G,total,12,6,0,6,Poco M7 Plus 5G,partial_1_8
+Poco M7 Pro 5G,buy,12,12,0,0,купить Poco M7 Pro 5G,complete
+Poco M7 Pro 5G,total,12,12,0,0,Poco M7 Pro 5G,complete
+Poco X6 5G,buy,12,12,0,0,купить Poco X6 5G,complete
+Poco X6 5G,total,12,12,0,0,Poco X6 5G,complete
+Poco X6 Neo,buy,12,12,0,0,купить Poco X6 Neo,complete
+Poco X6 Neo,total,12,12,0,0,Poco X6 Neo,complete
+Poco X6 Pro 5G,buy,12,12,0,0,купить Poco X6 Pro 5G,complete
+Poco X6 Pro 5G,total,12,12,0,0,Poco X6 Pro 5G,complete
+Poco X7 5G,buy,12,12,0,0,купить Poco X7 5G,complete
+Poco X7 5G,total,12,12,0,0,Poco X7 5G,complete
+Poco X7 Pro,buy,12,12,0,0,купить Poco X7 Pro,complete
+Poco X7 Pro,total,12,12,0,0,Poco X7 Pro,complete
+Realme 11 Pro,buy,12,12,0,0,купить Realme 11 Pro,complete
+Realme 11 Pro,total,12,12,0,0,Realme 11 Pro,complete
+Realme 11x 5G,buy,12,5,0,7,купить Realme 11x 5G,partial_1_8
+Realme 11x 5G,total,12,12,0,0,Realme 11x 5G,complete
+Realme 12 5G,buy,12,12,0,0,купить Realme 12 5G,complete
+Realme 12 5G,total,12,12,0,0,Realme 12 5G,complete
+Realme 12 Plus 5G,buy,12,12,0,0,купить Realme 12 Plus 5G,complete
+Realme 12 Plus 5G,total,12,12,0,0,Realme 12 Plus 5G,complete
+Realme 12 Pro 5G,buy,12,12,0,0,купить Realme 12 Pro 5G,complete
+Realme 12 Pro 5G,total,12,12,0,0,Realme 12 Pro 5G,complete
+Realme 12 Pro Plus 5G,buy,12,12,0,0,купить Realme 12 Pro Plus 5G,complete
+Realme 12 Pro Plus 5G,total,12,12,0,0,Realme 12 Pro Plus 5G,complete
+Realme 12X,buy,12,12,0,0,купить Realme 12X,complete
+Realme 12X,total,12,12,0,0,Realme 12X,complete
+Realme 12X 5G,buy,12,9,0,3,купить Realme 12X 5G,partial_9_11
+Realme 12X 5G,total,12,12,0,0,Realme 12X 5G,complete
+Realme 13 5G,buy,12,12,0,0,купить Realme 13 5G,complete
+Realme 13 5G,total,12,12,0,0,Realme 13 5G,complete
+Realme 13 Plus 5G,buy,12,12,0,0,купить Realme 13 Plus 5G,complete
+Realme 13 Plus 5G,total,12,12,0,0,Realme 13 Plus 5G,complete
+Realme 13 Pro 5G,buy,12,12,0,0,купить Realme 13 Pro 5G,complete
+Realme 13 Pro 5G,total,12,12,0,0,Realme 13 Pro 5G,complete
+Realme 13 Pro Plus 5G,buy,12,12,0,0,купить Realme 13 Pro Plus 5G,complete
+Realme 13 Pro Plus 5G,total,12,12,0,0,Realme 13 Pro Plus 5G,complete
+Realme 14 Pro 5G,buy,12,12,0,0,купить Realme 14 Pro 5G,complete
+Realme 14 Pro 5G,total,12,12,0,0,Realme 14 Pro 5G,complete
+Realme 14 Pro Lite 5G,buy,12,0,0,12,купить Realme 14 Pro Lite 5G,no_data
+Realme 14 Pro Lite 5G,total,12,10,0,2,Realme 14 Pro Lite 5G,partial_9_11
+Realme 14 Pro Plus,buy,12,12,0,0,купить Realme 14 Pro Plus,complete
+Realme 14 Pro Plus,total,12,12,0,0,Realme 14 Pro Plus,complete
+Realme 14 Pro Plus 5G,buy,12,12,0,0,купить Realme 14 Pro Plus 5G,complete
+Realme 14 Pro Plus 5G,total,12,12,0,0,Realme 14 Pro Plus 5G,complete
+Realme 14T 5G,buy,12,9,0,3,купить Realme 14T 5G,partial_9_11
+Realme 14T 5G,total,12,12,0,0,Realme 14T 5G,complete
+Realme 14x,buy,12,11,0,1,купить Realme 14x,partial_9_11
+Realme 14x,total,12,12,0,0,Realme 14x,complete
+Realme 14x 5G,buy,12,10,0,2,купить Realme 14x 5G,partial_9_11
+Realme 14x 5G,total,12,12,0,0,Realme 14x 5G,complete
+Realme 15 5G,buy,12,6,0,6,купить Realme 15 5G,partial_1_8
+Realme 15 5G,total,12,12,0,0,Realme 15 5G,complete
+Realme 15 Pro 5G,buy,12,6,0,6,купить Realme 15 Pro 5G,partial_1_8
+Realme 15 Pro 5G,total,12,12,0,0,Realme 15 Pro 5G,complete
+Realme 15 Pro Game of Thrones Limited Edition,buy,12,0,0,12,купить Realme 15 Pro Game of Thrones Limited Edition,no_data
+Realme 15 Pro Game of Thrones Limited Edition,total,12,0,0,12,Realme 15 Pro Game of Thrones Limited Edition,no_data
+Realme 15T,buy,12,5,0,7,купить Realme 15T,partial_1_8
+Realme 15T,total,12,7,0,5,Realme 15T,partial_1_8
+Realme 15T 5G,buy,12,3,0,9,купить Realme 15T 5G,partial_1_8
+Realme 15T 5G,total,12,5,0,7,Realme 15T 5G,partial_1_8
+Realme 15x 5G,buy,12,1,0,11,купить Realme 15x 5G,partial_1_8
+Realme 15x 5G,total,12,6,0,6,Realme 15x 5G,partial_1_8
+Realme C51,buy,12,12,0,0,купить Realme C51,complete
+Realme C51,total,12,12,0,0,Realme C51,complete
+Realme C53,buy,12,12,0,0,купить Realme C53,complete
+Realme C53,total,12,12,0,0,Realme C53,complete
+Realme C61,buy,12,12,0,0,купить Realme C61,complete
+Realme C61,total,12,12,0,0,Realme C61,complete
+Realme C63,buy,12,12,0,0,купить Realme C63,complete
+Realme C63,total,12,12,0,0,Realme C63,complete
+Realme C63 5G,buy,12,0,0,12,купить Realme C63 5G,no_data
+Realme C63 5G,total,12,12,0,0,Realme C63 5G,complete
+Realme C65 5G,buy,12,3,0,9,купить Realme C65 5G,partial_1_8
+Realme C65 5G,total,12,12,0,0,Realme C65 5G,complete
+Realme C67 5G,buy,12,7,0,5,купить Realme C67 5G,partial_1_8
+Realme C67 5G,total,12,12,0,0,Realme C67 5G,complete
+Realme C71,buy,12,8,0,4,купить Realme C71,partial_1_8
+Realme C71,total,12,12,0,0,Realme C71,complete
+Realme C73,buy,12,6,0,6,купить Realme C73,partial_1_8
+Realme C73,total,12,12,0,0,Realme C73,complete
+Realme C75 5G,buy,12,6,0,6,купить Realme C75 5G,partial_1_8
+Realme C75 5G,total,12,12,0,0,Realme C75 5G,complete
+Realme GT 6,buy,12,12,0,0,купить Realme GT 6,complete
+Realme GT 6,total,12,12,0,0,Realme GT 6,complete
+Realme GT 6 5G,buy,12,6,0,6,купить Realme GT 6 5G,partial_1_8
+Realme GT 6 5G,total,12,12,0,0,Realme GT 6 5G,complete
+Realme GT 6T,buy,12,12,0,0,купить Realme GT 6T,complete
+Realme GT 6T,total,12,12,0,0,Realme GT 6T,complete
+Realme GT 7,buy,12,12,0,0,купить Realme GT 7,complete
+Realme GT 7,total,12,12,0,0,Realme GT 7,complete
+Realme GT 7 Pro 5G,buy,12,0,0,12,купить Realme GT 7 Pro 5G,no_data
+Realme GT 7 Pro 5G,total,12,12,0,0,Realme GT 7 Pro 5G,complete
+Realme GT 7T,buy,12,11,0,1,купить Realme GT 7T,partial_9_11
+Realme GT 7T,total,12,12,0,0,Realme GT 7T,complete
+Realme Narzo 60X,buy,12,10,0,2,купить Realme Narzo 60X,partial_9_11
+Realme Narzo 60X,total,12,12,0,0,Realme Narzo 60X,complete
+Realme Narzo 70 Pro 5G,buy,12,4,0,8,купить Realme Narzo 70 Pro 5G,partial_1_8
+Realme Narzo 70 Pro 5G,total,12,12,0,0,Realme Narzo 70 Pro 5G,complete
+Realme Narzo 70 Turbo 5G,buy,12,6,0,6,купить Realme Narzo 70 Turbo 5G,partial_1_8
+Realme Narzo 70 Turbo 5G,total,12,12,0,0,Realme Narzo 70 Turbo 5G,complete
+Realme Narzo 70x 5G,buy,12,0,0,12,купить Realme Narzo 70x 5G,no_data
+Realme Narzo 70x 5G,total,12,5,0,7,Realme Narzo 70x 5G,partial_1_8
+Realme Narzo 80 Lite,buy,12,5,0,7,купить Realme Narzo 80 Lite,partial_1_8
+Realme Narzo 80 Lite,total,12,7,0,5,Realme Narzo 80 Lite,partial_1_8
+Realme Narzo 80 Lite 4G,buy,12,0,0,12,купить Realme Narzo 80 Lite 4G,no_data
+Realme Narzo 80 Lite 4G,total,12,3,0,9,Realme Narzo 80 Lite 4G,partial_1_8
+Realme Narzo 80 Lite 5G,buy,12,5,0,7,купить Realme Narzo 80 Lite 5G,partial_1_8
+Realme Narzo 80 Lite 5G,total,12,5,0,7,Realme Narzo 80 Lite 5G,partial_1_8
+Realme Narzo 80 Pro 5G,buy,12,5,0,7,купить Realme Narzo 80 Pro 5G,partial_1_8
+Realme Narzo 80 Pro 5G,total,12,9,0,3,Realme Narzo 80 Pro 5G,partial_9_11
+Realme Narzo 80x 5G,buy,12,2,0,10,купить Realme Narzo 80x 5G,partial_1_8
+Realme Narzo 80x 5G,total,12,7,0,5,Realme Narzo 80x 5G,partial_1_8
+Realme Narzo N63,buy,12,0,0,12,купить Realme Narzo N63,no_data
+Realme Narzo N63,total,12,0,0,12,Realme Narzo N63,no_data
+Realme Narzo N65 5G,buy,12,0,0,12,купить Realme Narzo N65 5G,no_data
+Realme Narzo N65 5G,total,12,6,0,6,Realme Narzo N65 5G,partial_1_8
+Realme P1 5G,buy,12,6,0,6,купить Realme P1 5G,partial_1_8
+Realme P1 5G,total,12,12,0,0,Realme P1 5G,complete
+Realme P1 Pro 5G,buy,12,0,0,12,купить Realme P1 Pro 5G,no_data
+Realme P1 Pro 5G,total,12,11,0,1,Realme P1 Pro 5G,partial_9_11
+Realme P1 Speed 5G,buy,12,1,0,11,купить Realme P1 Speed 5G,partial_1_8
+Realme P1 Speed 5G,total,12,4,0,8,Realme P1 Speed 5G,partial_1_8
+Realme P2 Pro,buy,12,8,0,4,купить Realme P2 Pro,partial_1_8
+Realme P2 Pro,total,12,12,0,0,Realme P2 Pro,complete
+Realme P2 Pro 5G,buy,12,0,0,12,купить Realme P2 Pro 5G,no_data
+Realme P2 Pro 5G,total,12,8,0,4,Realme P2 Pro 5G,partial_1_8
+Realme P3 5G,buy,12,10,0,2,купить Realme P3 5G,partial_9_11
+Realme P3 5G,total,12,11,0,1,Realme P3 5G,partial_9_11
+Realme P3 Lite 5G,buy,12,2,0,10,купить Realme P3 Lite 5G,partial_1_8
+Realme P3 Lite 5G,total,12,4,0,8,Realme P3 Lite 5G,partial_1_8
+Realme P3 Pro 5G,buy,12,10,0,2,купить Realme P3 Pro 5G,partial_9_11
+Realme P3 Pro 5G,total,12,12,0,0,Realme P3 Pro 5G,complete
+Realme P3 Ultra,buy,12,10,0,2,купить Realme P3 Ultra,partial_9_11
+Realme P3 Ultra,total,12,12,0,0,Realme P3 Ultra,complete
+Realme P3x 5G,buy,12,5,0,7,купить Realme P3x 5G,partial_1_8
+Realme P3x 5G,total,12,11,0,1,Realme P3x 5G,partial_9_11
+Realme P4 5G,buy,12,5,0,7,купить Realme P4 5G,partial_1_8
+Realme P4 5G,total,12,5,0,7,Realme P4 5G,partial_1_8
+Realme P4 Pro 5G,buy,12,5,0,7,купить Realme P4 Pro 5G,partial_1_8
+Realme P4 Pro 5G,total,12,6,0,6,Realme P4 Pro 5G,partial_1_8
+Ringme Bold P70,buy,12,0,0,12,купить Ringme Bold P70,no_data
+Ringme Bold P70,total,12,0,0,12,Ringme Bold P70,no_data
+Samsung Galaxy A05s,buy,12,12,0,0,купить Samsung Galaxy A05s,complete
+Samsung Galaxy A05s,total,12,12,0,0,Samsung Galaxy A05s,complete
+Samsung Galaxy A06,buy,12,12,0,0,купить Samsung Galaxy A06,complete
+Samsung Galaxy A06,total,12,12,0,0,Samsung Galaxy A06,complete
+Samsung Galaxy A06 5G,buy,12,5,0,7,купить Samsung Galaxy A06 5G,partial_1_8
+Samsung Galaxy A06 5G,total,12,12,0,0,Samsung Galaxy A06 5G,complete
+Samsung Galaxy A07 4G,buy,12,2,0,10,купить Samsung Galaxy A07 4G,partial_1_8
+Samsung Galaxy A07 4G,total,12,5,0,7,Samsung Galaxy A07 4G,partial_1_8
+Samsung Galaxy A14 4G,buy,12,0,0,12,купить Samsung Galaxy A14 4G,no_data
+Samsung Galaxy A14 4G,total,12,12,0,0,Samsung Galaxy A14 4G,complete
+Samsung Galaxy A16 5G,buy,12,12,0,0,купить Samsung Galaxy A16 5G,complete
+Samsung Galaxy A16 5G,total,12,12,0,0,Samsung Galaxy A16 5G,complete
+Samsung Galaxy A17 5G,buy,12,5,0,7,купить Samsung Galaxy A17 5G,partial_1_8
+Samsung Galaxy A17 5G,total,12,10,0,2,Samsung Galaxy A17 5G,partial_9_11
+Samsung Galaxy A25 5G,buy,12,12,0,0,купить Samsung Galaxy A25 5G,complete
+Samsung Galaxy A25 5G,total,12,12,0,0,Samsung Galaxy A25 5G,complete
+Samsung Galaxy A26,buy,12,12,0,0,купить Samsung Galaxy A26,complete
+Samsung Galaxy A26,total,12,12,0,0,Samsung Galaxy A26,complete
+Samsung Galaxy A26 5G,buy,12,10,0,2,купить Samsung Galaxy A26 5G,partial_9_11
+Samsung Galaxy A26 5G,total,12,12,0,0,Samsung Galaxy A26 5G,complete
+Samsung Galaxy A35 5G,buy,12,12,0,0,купить Samsung Galaxy A35 5G,complete
+Samsung Galaxy A35 5G,total,12,12,0,0,Samsung Galaxy A35 5G,complete
+Samsung Galaxy A36 5G,buy,12,10,0,2,купить Samsung Galaxy A36 5G,partial_9_11
+Samsung Galaxy A36 5G,total,12,12,0,0,Samsung Galaxy A36 5G,complete
+Samsung Galaxy A55 5G,buy,12,12,0,0,купить Samsung Galaxy A55 5G,complete
+Samsung Galaxy A55 5G,total,12,12,0,0,Samsung Galaxy A55 5G,complete
+Samsung Galaxy A56 5G,buy,12,12,0,0,купить Samsung Galaxy A56 5G,complete
+Samsung Galaxy A56 5G,total,12,12,0,0,Samsung Galaxy A56 5G,complete
+Samsung Galaxy F05,buy,12,0,0,12,купить Samsung Galaxy F05,no_data
+Samsung Galaxy F05,total,12,9,0,3,Samsung Galaxy F05,partial_9_11
+Samsung Galaxy F06 5G,buy,12,4,0,8,купить Samsung Galaxy F06 5G,partial_1_8
+Samsung Galaxy F06 5G,total,12,9,0,3,Samsung Galaxy F06 5G,partial_9_11
+Samsung Galaxy F07,buy,12,1,0,11,купить Samsung Galaxy F07,partial_1_8
+Samsung Galaxy F07,total,12,6,0,6,Samsung Galaxy F07,partial_1_8
+Samsung Galaxy F15 5G,buy,12,3,0,9,купить Samsung Galaxy F15 5G,partial_1_8
+Samsung Galaxy F15 5G,total,12,10,0,2,Samsung Galaxy F15 5G,partial_9_11
+Samsung Galaxy F16 5G,buy,12,0,0,12,купить Samsung Galaxy F16 5G,no_data
+Samsung Galaxy F16 5G,total,12,11,0,1,Samsung Galaxy F16 5G,partial_9_11
+Samsung Galaxy F17 5G,buy,12,1,0,11,купить Samsung Galaxy F17 5G,partial_1_8
+Samsung Galaxy F17 5G,total,12,6,0,6,Samsung Galaxy F17 5G,partial_1_8
+Samsung Galaxy F34 5G,buy,12,1,0,11,купить Samsung Galaxy F34 5G,partial_1_8
+Samsung Galaxy F34 5G,total,12,9,0,3,Samsung Galaxy F34 5G,partial_9_11
+Samsung Galaxy F36 5G,buy,12,1,0,11,купить Samsung Galaxy F36 5G,partial_1_8
+Samsung Galaxy F36 5G,total,12,6,0,6,Samsung Galaxy F36 5G,partial_1_8
+Samsung Galaxy F55 5G,buy,12,8,0,4,купить Samsung Galaxy F55 5G,partial_1_8
+Samsung Galaxy F55 5G,total,12,12,0,0,Samsung Galaxy F55 5G,complete
+Samsung Galaxy F56 5G,buy,12,1,0,11,купить Samsung Galaxy F56 5G,partial_1_8
+Samsung Galaxy F56 5G,total,12,8,0,4,Samsung Galaxy F56 5G,partial_1_8
+Samsung Galaxy M05,buy,12,1,0,11,купить Samsung Galaxy M05,partial_1_8
+Samsung Galaxy M05,total,12,11,0,1,Samsung Galaxy M05,partial_9_11
+Samsung Galaxy M06,buy,12,2,0,10,купить Samsung Galaxy M06,partial_1_8
+Samsung Galaxy M06,total,12,12,0,0,Samsung Galaxy M06,complete
+Samsung Galaxy M06 5G,buy,12,0,0,12,купить Samsung Galaxy M06 5G,no_data
+Samsung Galaxy M06 5G,total,12,11,0,1,Samsung Galaxy M06 5G,partial_9_11
+Samsung Galaxy M07 4G,buy,12,0,0,12,купить Samsung Galaxy M07 4G,no_data
+Samsung Galaxy M07 4G,total,12,1,0,11,Samsung Galaxy M07 4G,partial_1_8
+Samsung Galaxy M14 4G,buy,12,0,0,12,купить Samsung Galaxy M14 4G,no_data
+Samsung Galaxy M14 4G,total,12,2,0,10,Samsung Galaxy M14 4G,partial_1_8
+Samsung Galaxy M15 5G,buy,12,12,0,0,купить Samsung Galaxy M15 5G,complete
+Samsung Galaxy M15 5G,total,12,12,0,0,Samsung Galaxy M15 5G,complete
+Samsung Galaxy M15 5G Prime Edition,buy,12,0,0,12,купить Samsung Galaxy M15 5G Prime Edition,no_data
+Samsung Galaxy M15 5G Prime Edition,total,12,4,0,8,Samsung Galaxy M15 5G Prime Edition,partial_1_8
+Samsung Galaxy M16 5G,buy,12,6,0,6,купить Samsung Galaxy M16 5G,partial_1_8
+Samsung Galaxy M16 5G,total,12,12,0,0,Samsung Galaxy M16 5G,complete
+Samsung Galaxy M17 5G,buy,12,2,0,10,купить Samsung Galaxy M17 5G,partial_1_8
+Samsung Galaxy M17 5G,total,12,8,0,4,Samsung Galaxy M17 5G,partial_1_8
+Samsung Galaxy M34 5G,buy,12,7,0,5,купить Samsung Galaxy M34 5G,partial_1_8
+Samsung Galaxy M34 5G,total,12,12,0,0,Samsung Galaxy M34 5G,complete
+Samsung Galaxy M35 5G,buy,12,12,0,0,купить Samsung Galaxy M35 5G,complete
+Samsung Galaxy M35 5G,total,12,12,0,0,Samsung Galaxy M35 5G,complete
+Samsung Galaxy M36 5G,buy,12,3,0,9,купить Samsung Galaxy M36 5G,partial_1_8
+Samsung Galaxy M36 5G,total,12,12,0,0,Samsung Galaxy M36 5G,complete
+Samsung Galaxy M55,buy,12,12,0,0,купить Samsung Galaxy M55,complete
+Samsung Galaxy M55,total,12,12,0,0,Samsung Galaxy M55,complete
+Samsung Galaxy M55s,buy,12,5,0,7,купить Samsung Galaxy M55s,partial_1_8
+Samsung Galaxy M55s,total,12,12,0,0,Samsung Galaxy M55s,complete
+Samsung Galaxy M55s 5G,buy,12,0,0,12,купить Samsung Galaxy M55s 5G,no_data
+Samsung Galaxy M55s 5G,total,12,11,0,1,Samsung Galaxy M55s 5G,partial_9_11
+Samsung Galaxy M56,buy,12,12,0,0,купить Samsung Galaxy M56,complete
+Samsung Galaxy M56,total,12,12,0,0,Samsung Galaxy M56,complete
+Samsung Galaxy M56 5G,buy,12,9,0,3,купить Samsung Galaxy M56 5G,partial_9_11
+Samsung Galaxy M56 5G,total,12,10,0,2,Samsung Galaxy M56 5G,partial_9_11
+Samsung Galaxy S21 FE,buy,12,12,0,0,купить Samsung Galaxy S21 FE,complete
+Samsung Galaxy S21 FE,total,12,12,0,0,Samsung Galaxy S21 FE,complete
+Samsung Galaxy S23 FE 5G,buy,12,7,0,5,купить Samsung Galaxy S23 FE 5G,partial_1_8
+Samsung Galaxy S23 FE 5G,total,12,12,0,0,Samsung Galaxy S23 FE 5G,complete
+Samsung Galaxy S24,buy,12,12,0,0,купить Samsung Galaxy S24,complete
+Samsung Galaxy S24,total,12,12,0,0,Samsung Galaxy S24,complete
+Samsung Galaxy S24 5G,total,12,12,0,0,Samsung Galaxy S24 5G,complete
+Samsung Galaxy S24 FE,buy,12,12,0,0,купить Samsung Galaxy S24 FE,complete
+Samsung Galaxy S24 FE,total,12,12,0,0,Samsung Galaxy S24 FE,complete
+Samsung Galaxy S24 FE 5G,buy,12,5,0,7,купить Samsung Galaxy S24 FE 5G,partial_1_8
+Samsung Galaxy S24 FE 5G,total,12,12,0,0,Samsung Galaxy S24 FE 5G,complete
+Samsung Galaxy S24 Ultra,buy,12,12,0,0,купить Samsung Galaxy S24 Ultra,complete
+Samsung Galaxy S24 Ultra,total,12,12,0,0,Samsung Galaxy S24 Ultra,complete
+Samsung Galaxy S25,buy,12,12,0,0,купить Samsung Galaxy S25,complete
+Samsung Galaxy S25,total,12,12,0,0,Samsung Galaxy S25,complete
+Samsung Galaxy S25 Edge,buy,12,12,0,0,купить Samsung Galaxy S25 Edge,complete
+Samsung Galaxy S25 Edge,total,12,12,0,0,Samsung Galaxy S25 Edge,complete
+Samsung Galaxy S25 FE,buy,12,12,0,0,купить Samsung Galaxy S25 FE,complete
+Samsung Galaxy S25 FE,total,12,12,0,0,Samsung Galaxy S25 FE,complete
+Samsung Galaxy S25 Plus,buy,12,12,0,0,купить Samsung Galaxy S25 Plus,complete
+Samsung Galaxy S25 Plus,total,12,12,0,0,Samsung Galaxy S25 Plus,complete
+Samsung Galaxy S25 Ultra,buy,12,12,0,0,купить Samsung Galaxy S25 Ultra,complete
+Samsung Galaxy S25 Ultra,total,12,12,0,0,Samsung Galaxy S25 Ultra,complete
+Samsung Galaxy Z Flip 5,buy,12,12,0,0,купить Samsung Galaxy Z Flip 5,complete
+Samsung Galaxy Z Flip 5,total,12,12,0,0,Samsung Galaxy Z Flip 5,complete
+Samsung Galaxy Z Flip 6,buy,12,12,0,0,купить Samsung Galaxy Z Flip 6,complete
+Samsung Galaxy Z Flip 6,total,12,12,0,0,Samsung Galaxy Z Flip 6,complete
+Samsung Galaxy Z Flip 6 5G,buy,12,0,0,12,купить Samsung Galaxy Z Flip 6 5G,no_data
+Samsung Galaxy Z Flip 6 5G,total,12,12,0,0,Samsung Galaxy Z Flip 6 5G,complete
+Samsung Galaxy Z Flip 7 5G,buy,12,0,0,12,купить Samsung Galaxy Z Flip 7 5G,no_data
+Samsung Galaxy Z Flip 7 5G,total,12,6,0,6,Samsung Galaxy Z Flip 7 5G,partial_1_8
+Samsung Galaxy Z Flip 7 FE,buy,12,6,0,6,купить Samsung Galaxy Z Flip 7 FE,partial_1_8
+Samsung Galaxy Z Flip 7 FE,total,12,9,0,3,Samsung Galaxy Z Flip 7 FE,partial_9_11
+Samsung Galaxy Z Flip 7 FE 5G,buy,12,0,0,12,купить Samsung Galaxy Z Flip 7 FE 5G,no_data
+Samsung Galaxy Z Flip 7 FE 5G,total,12,2,0,10,Samsung Galaxy Z Flip 7 FE 5G,partial_1_8
+Samsung Galaxy Z Fold 5,buy,12,12,0,0,купить Samsung Galaxy Z Fold 5,complete
+Samsung Galaxy Z Fold 5,total,12,12,0,0,Samsung Galaxy Z Fold 5,complete
+Samsung Galaxy Z Fold 6,buy,12,12,0,0,купить Samsung Galaxy Z Fold 6,complete
+Samsung Galaxy Z Fold 6,total,12,12,0,0,Samsung Galaxy Z Fold 6,complete
+Samsung Galaxy Z Fold 7,buy,12,11,0,1,купить Samsung Galaxy Z Fold 7,partial_9_11
+Samsung Galaxy Z Fold 7,total,12,12,0,0,Samsung Galaxy Z Fold 7,complete
+TECNO Spark GO 1,buy,12,12,0,0,купить TECNO Spark GO 1,complete
+TECNO Spark GO 1,total,12,12,0,0,TECNO Spark GO 1,complete
+Tecno Camon 20 Pro 5G,buy,12,12,0,0,купить Tecno Camon 20 Pro 5G,complete
+Tecno Camon 20 Pro 5G,total,12,12,0,0,Tecno Camon 20 Pro 5G,complete
+Tecno Camon 30 5G,buy,12,12,0,0,купить Tecno Camon 30 5G,complete
+Tecno Camon 30 5G,total,12,12,0,0,Tecno Camon 30 5G,complete
+Tecno Camon 30 Premier 5G,buy,12,12,0,0,купить Tecno Camon 30 Premier 5G,complete
+Tecno Camon 30 Premier 5G,total,12,12,0,0,Tecno Camon 30 Premier 5G,complete
+Tecno POP 9 4G,buy,12,0,0,12,купить Tecno POP 9 4G,no_data
+Tecno POP 9 4G,total,12,8,0,4,Tecno POP 9 4G,partial_1_8
+Tecno Phantom V Flip,buy,12,12,0,0,купить Tecno Phantom V Flip,complete
+Tecno Phantom V Flip,total,12,12,0,0,Tecno Phantom V Flip,complete
+Tecno Phantom V Flip 2,buy,12,12,0,0,купить Tecno Phantom V Flip 2,complete
+Tecno Phantom V Flip 2,total,12,12,0,0,Tecno Phantom V Flip 2,complete
+Tecno Phantom V Fold 2,buy,12,12,0,0,купить Tecno Phantom V Fold 2,complete
+Tecno Phantom V Fold 2,total,12,12,0,0,Tecno Phantom V Fold 2,complete
+Tecno Pop 9 5G,buy,12,2,0,10,купить Tecno Pop 9 5G,partial_1_8
+Tecno Pop 9 5G,total,12,12,0,0,Tecno Pop 9 5G,complete
+Tecno Pova 6 Neo 5G,buy,12,5,0,7,купить Tecno Pova 6 Neo 5G,partial_1_8
+Tecno Pova 6 Neo 5G,total,12,12,0,0,Tecno Pova 6 Neo 5G,complete
+Tecno Pova 7 5G,buy,12,6,0,6,купить Tecno Pova 7 5G,partial_1_8
+Tecno Pova 7 5G,total,12,12,0,0,Tecno Pova 7 5G,complete
+Tecno Pova 7 Pro 5G,buy,12,11,0,1,купить Tecno Pova 7 Pro 5G,partial_9_11
+Tecno Pova 7 Pro 5G,total,12,12,0,0,Tecno Pova 7 Pro 5G,complete
+Tecno Pova Curve 5G,buy,12,8,0,4,купить Tecno Pova Curve 5G,partial_1_8
+Tecno Pova Curve 5G,total,12,8,0,4,Tecno Pova Curve 5G,partial_1_8
+Tecno Pova Slim 5G,buy,12,4,0,8,купить Tecno Pova Slim 5G,partial_1_8
+Tecno Pova Slim 5G,total,12,5,0,7,Tecno Pova Slim 5G,partial_1_8
+Tecno Spark 20 Pro 5G,buy,12,0,0,12,купить Tecno Spark 20 Pro 5G,no_data
+Tecno Spark 20 Pro 5G,total,12,12,0,0,Tecno Spark 20 Pro 5G,complete
+Tecno Spark 30C 5G,buy,12,7,0,5,купить Tecno Spark 30C 5G,partial_1_8
+Tecno Spark 30C 5G,total,12,12,0,0,Tecno Spark 30C 5G,complete
+Tecno Spark Go 1,buy,12,12,0,0,купить Tecno Spark Go 1,complete
+Tecno Spark Go 1,total,12,12,0,0,Tecno Spark Go 1,complete
+Tecno Spark Go 2,buy,12,7,0,5,купить Tecno Spark Go 2,partial_1_8
+Tecno Spark Go 2,total,12,12,0,0,Tecno Spark Go 2,complete
+Tecno Spark Go 5G,buy,12,4,0,8,купить Tecno Spark Go 5G,partial_1_8
+Tecno Spark Go 5G,total,12,5,0,7,Tecno Spark Go 5G,partial_1_8
+Ulefone Armor 29 Pro 5G,buy,12,0,0,12,купить Ulefone Armor 29 Pro 5G,no_data
+Ulefone Armor 29 Pro 5G,total,12,3,0,9,Ulefone Armor 29 Pro 5G,partial_1_8
+Vivo T3 5G,buy,12,7,0,5,купить Vivo T3 5G,partial_1_8
+Vivo T3 5G,total,12,12,0,0,Vivo T3 5G,complete
+Vivo T3 Lite 5G,buy,12,0,0,12,купить Vivo T3 Lite 5G,no_data
+Vivo T3 Lite 5G,total,12,3,0,9,Vivo T3 Lite 5G,partial_1_8
+Vivo T3 Pro,buy,12,5,0,7,купить Vivo T3 Pro,partial_1_8
+Vivo T3 Pro,total,12,12,0,0,Vivo T3 Pro,complete
+Vivo T3 Ultra,buy,12,10,0,2,купить Vivo T3 Ultra,partial_9_11
+Vivo T3 Ultra,total,12,12,0,0,Vivo T3 Ultra,complete
+Vivo T3x 5G,buy,12,1,0,11,купить Vivo T3x 5G,partial_1_8
+Vivo T3x 5G,total,12,6,0,6,Vivo T3x 5G,partial_1_8
+Vivo T4 5G,buy,12,7,0,5,купить Vivo T4 5G,partial_1_8
+Vivo T4 5G,total,12,10,0,2,Vivo T4 5G,partial_9_11
+Vivo T4 Lite 5G,buy,12,0,0,12,купить Vivo T4 Lite 5G,no_data
+Vivo T4 Lite 5G,total,12,5,0,7,Vivo T4 Lite 5G,partial_1_8
+Vivo T4 Pro 5G,buy,12,0,0,12,купить Vivo T4 Pro 5G,no_data
+Vivo T4 Pro 5G,total,12,4,0,8,Vivo T4 Pro 5G,partial_1_8
+Vivo T4 Ultra,buy,12,7,0,5,купить Vivo T4 Ultra,partial_1_8
+Vivo T4 Ultra,total,12,12,0,0,Vivo T4 Ultra,complete
+Vivo T4R 5G,buy,12,1,0,11,купить Vivo T4R 5G,partial_1_8
+Vivo T4R 5G,total,12,5,0,7,Vivo T4R 5G,partial_1_8
+Vivo T4x 5G,buy,12,10,0,2,купить Vivo T4x 5G,partial_9_11
+Vivo T4x 5G,total,12,11,0,1,Vivo T4x 5G,partial_9_11
+Vivo V29e,buy,12,12,0,0,купить Vivo V29e,complete
+Vivo V29e,total,12,12,0,0,Vivo V29e,complete
+Vivo V30 5G,buy,12,8,0,4,купить Vivo V30 5G,partial_1_8
+Vivo V30 5G,total,12,12,0,0,Vivo V30 5G,complete
+Vivo V30 Pro,buy,12,12,0,0,купить Vivo V30 Pro,complete
+Vivo V30 Pro,total,12,12,0,0,Vivo V30 Pro,complete
+Vivo V30e 5G,buy,12,0,0,12,купить Vivo V30e 5G,no_data
+Vivo V30e 5G,total,12,12,0,0,Vivo V30e 5G,complete
+Vivo V40 5G,buy,12,12,0,0,купить Vivo V40 5G,complete
+Vivo V40 5G,total,12,12,0,0,Vivo V40 5G,complete
+Vivo V40 Pro,buy,12,12,0,0,купить Vivo V40 Pro,complete
+Vivo V40 Pro,total,12,12,0,0,Vivo V40 Pro,complete
+Vivo V40 Pro 5G,buy,12,3,0,9,купить Vivo V40 Pro 5G,partial_1_8
+Vivo V40 Pro 5G,total,12,12,0,0,Vivo V40 Pro 5G,complete
+Vivo V40e 5G,buy,12,0,0,12,купить Vivo V40e 5G,no_data
+Vivo V40e 5G,total,12,5,0,7,Vivo V40e 5G,partial_1_8
+Vivo V50 5G,buy,12,8,0,4,купить Vivo V50 5G,partial_1_8
+Vivo V50 5G,total,12,12,0,0,Vivo V50 5G,complete
+Vivo V50e,buy,12,7,0,5,купить Vivo V50e,partial_1_8
+Vivo V50e,total,12,12,0,0,Vivo V50e,complete
+Vivo V50e 5G,buy,12,1,0,11,купить Vivo V50e 5G,partial_1_8
+Vivo V50e 5G,total,12,9,0,3,Vivo V50e 5G,partial_9_11
+Vivo V60 5G,buy,12,3,0,9,купить Vivo V60 5G,partial_1_8
+Vivo V60 5G,total,12,6,0,6,Vivo V60 5G,partial_1_8
+Vivo V60e,buy,12,3,0,9,купить Vivo V60e,partial_1_8
+Vivo V60e,total,12,4,0,8,Vivo V60e,partial_1_8
+Vivo X Fold 3 Pro,buy,12,12,0,0,купить Vivo X Fold 3 Pro,complete
+Vivo X Fold 3 Pro,total,12,12,0,0,Vivo X Fold 3 Pro,complete
+Vivo X Fold 5 5G,buy,12,0,0,12,купить Vivo X Fold 5 5G,no_data
+Vivo X Fold 5 5G,total,12,4,0,8,Vivo X Fold 5 5G,partial_1_8
+Vivo X100 5G,buy,12,0,0,12,купить Vivo X100 5G,no_data
+Vivo X100 5G,total,12,12,0,0,Vivo X100 5G,complete
+Vivo X200,buy,12,12,0,0,купить Vivo X200,complete
+Vivo X200,total,12,12,0,0,Vivo X200,complete
+Vivo X200 5G,buy,12,12,0,0,купить Vivo X200 5G,complete
+Vivo X200 5G,total,12,12,0,0,Vivo X200 5G,complete
+Vivo X200 FE,buy,12,8,0,4,купить Vivo X200 FE,partial_1_8
+Vivo X200 FE,total,12,9,0,3,Vivo X200 FE,partial_9_11
+Vivo X200 Pro 5G,buy,12,12,0,0,купить Vivo X200 Pro 5G,complete
+Vivo X200 Pro 5G,total,12,12,0,0,Vivo X200 Pro 5G,complete
+Vivo Y17s,buy,12,12,0,0,купить Vivo Y17s,complete
+Vivo Y17s,total,12,12,0,0,Vivo Y17s,complete
+Vivo Y18i,buy,12,0,0,12,купить Vivo Y18i,no_data
+Vivo Y18i,total,12,2,0,10,Vivo Y18i,partial_1_8
+Vivo Y18t,buy,12,0,0,12,купить Vivo Y18t,no_data
+Vivo Y18t,total,12,1,0,11,Vivo Y18t,partial_1_8
+Vivo Y19 5G,buy,12,0,0,12,купить Vivo Y19 5G,no_data
+Vivo Y19 5G,total,12,5,0,7,Vivo Y19 5G,partial_1_8
+Vivo Y19e,buy,12,0,0,12,купить Vivo Y19e,no_data
+Vivo Y19e,total,12,6,0,6,Vivo Y19e,partial_1_8
+Vivo Y19s 5G,buy,12,2,0,10,купить Vivo Y19s 5G,partial_1_8
+Vivo Y19s 5G,total,12,2,0,10,Vivo Y19s 5G,partial_1_8
+Vivo Y200e 5G,buy,12,0,0,12,купить Vivo Y200e 5G,no_data
+Vivo Y200e 5G,total,12,0,0,12,Vivo Y200e 5G,no_data
+Vivo Y27 4G,buy,12,0,0,12,купить Vivo Y27 4G,no_data
+Vivo Y27 4G,total,12,12,0,0,Vivo Y27 4G,complete
+Vivo Y28 5G,buy,12,1,0,11,купить Vivo Y28 5G,partial_1_8
+Vivo Y28 5G,total,12,12,0,0,Vivo Y28 5G,complete
+Vivo Y28e 5G,buy,12,0,0,12,купить Vivo Y28e 5G,no_data
+Vivo Y28e 5G,total,12,0,0,12,Vivo Y28e 5G,no_data
+Vivo Y28s 5G,buy,12,0,0,12,купить Vivo Y28s 5G,no_data
+Vivo Y28s 5G,total,12,8,0,4,Vivo Y28s 5G,partial_1_8
+Vivo Y29 5G,buy,12,4,0,8,купить Vivo Y29 5G,partial_1_8
+Vivo Y29 5G,total,12,12,0,0,Vivo Y29 5G,complete
+Vivo Y300 5G,buy,12,6,0,6,купить Vivo Y300 5G,partial_1_8
+Vivo Y300 5G,total,12,12,0,0,Vivo Y300 5G,complete
+Vivo Y300 Plus,buy,12,0,0,12,купить Vivo Y300 Plus,no_data
+Vivo Y300 Plus,total,12,12,0,0,Vivo Y300 Plus,complete
+Vivo Y31 5G,buy,12,0,0,12,купить Vivo Y31 5G,no_data
+Vivo Y31 5G,total,12,4,0,8,Vivo Y31 5G,partial_1_8
+Vivo Y31 Pro 5G,buy,12,4,0,8,купить Vivo Y31 Pro 5G,partial_1_8
+Vivo Y31 Pro 5G,total,12,4,0,8,Vivo Y31 Pro 5G,partial_1_8
+Vivo Y39 5G,buy,12,5,0,7,купить Vivo Y39 5G,partial_1_8
+Vivo Y39 5G,total,12,11,0,1,Vivo Y39 5G,partial_9_11
+Vivo Y400 5G,buy,12,4,0,8,купить Vivo Y400 5G,partial_1_8
+Vivo Y400 5G,total,12,6,0,6,Vivo Y400 5G,partial_1_8
+Vivo Y400 Pro 5G,buy,12,5,0,7,купить Vivo Y400 Pro 5G,partial_1_8
+Vivo Y400 Pro 5G,total,12,6,0,6,Vivo Y400 Pro 5G,partial_1_8
+Vivo Y58 5G,buy,12,0,0,12,купить Vivo Y58 5G,no_data
+Vivo Y58 5G,total,12,3,0,9,Vivo Y58 5G,partial_1_8
+Xiaomi 14 Civi,buy,12,12,0,0,купить Xiaomi 14 Civi,complete
+Xiaomi 14 Civi,total,12,12,0,0,Xiaomi 14 Civi,complete
+Xiaomi 14 Civi Limited Edition,buy,12,0,0,12,купить Xiaomi 14 Civi Limited Edition,no_data
+Xiaomi 14 Civi Limited Edition,total,12,1,0,11,Xiaomi 14 Civi Limited Edition,partial_1_8
+Xiaomi 15,buy,12,12,0,0,купить Xiaomi 15,complete
+Xiaomi 15,total,12,12,0,0,Xiaomi 15,complete
+Xiaomi Redmi 12 4G,buy,12,12,0,0,купить Xiaomi Redmi 12 4G,complete
+Xiaomi Redmi 12 4G,total,12,12,0,0,Xiaomi Redmi 12 4G,complete
+Xiaomi Redmi 12 5G,buy,12,12,0,0,купить Xiaomi Redmi 12 5G,complete
+Xiaomi Redmi 12 5G,total,12,12,0,0,Xiaomi Redmi 12 5G,complete
+Xiaomi Redmi 13 5G,buy,12,12,0,0,купить Xiaomi Redmi 13 5G,complete
+Xiaomi Redmi 13 5G,total,12,12,0,0,Xiaomi Redmi 13 5G,complete
+Xiaomi Redmi 13C,buy,12,12,0,0,купить Xiaomi Redmi 13C,complete
+Xiaomi Redmi 13C,total,12,12,0,0,Xiaomi Redmi 13C,complete
+Xiaomi Redmi 13C 4G,buy,12,0,0,12,купить Xiaomi Redmi 13C 4G,no_data
+Xiaomi Redmi 13C 4G,total,12,12,0,0,Xiaomi Redmi 13C 4G,complete
+Xiaomi Redmi 13C 5G,buy,12,3,0,9,купить Xiaomi Redmi 13C 5G,partial_1_8
+Xiaomi Redmi 13C 5G,total,12,12,0,0,Xiaomi Redmi 13C 5G,complete
+Xiaomi Redmi 14C 5G,buy,12,1,0,11,купить Xiaomi Redmi 14C 5G,partial_1_8
+Xiaomi Redmi 14C 5G,total,12,12,0,0,Xiaomi Redmi 14C 5G,complete
+Xiaomi Redmi 15 5G,buy,12,5,0,7,купить Xiaomi Redmi 15 5G,partial_1_8
+Xiaomi Redmi 15 5G,total,12,12,0,0,Xiaomi Redmi 15 5G,complete
+Xiaomi Redmi A3,buy,12,12,0,0,купить Xiaomi Redmi A3,complete
+Xiaomi Redmi A3,total,12,12,0,0,Xiaomi Redmi A3,complete
+Xiaomi Redmi A3x,buy,12,12,0,0,купить Xiaomi Redmi A3x,complete
+Xiaomi Redmi A3x,total,12,12,0,0,Xiaomi Redmi A3x,complete
+Xiaomi Redmi A4 5G,buy,12,5,0,7,купить Xiaomi Redmi A4 5G,partial_1_8
+Xiaomi Redmi A4 5G,total,12,10,0,2,Xiaomi Redmi A4 5G,partial_9_11
+Xiaomi Redmi A5 4G,buy,12,1,0,11,купить Xiaomi Redmi A5 4G,partial_1_8
+Xiaomi Redmi A5 4G,total,12,11,0,1,Xiaomi Redmi A5 4G,partial_9_11
+Xiaomi Redmi Note 12 Pro,buy,12,12,0,0,купить Xiaomi Redmi Note 12 Pro,complete
+Xiaomi Redmi Note 12 Pro,total,12,12,0,0,Xiaomi Redmi Note 12 Pro,complete
+Xiaomi Redmi Note 13 5G,buy,12,12,0,0,купить Xiaomi Redmi Note 13 5G,complete
+Xiaomi Redmi Note 13 5G,total,12,12,0,0,Xiaomi Redmi Note 13 5G,complete
+Xiaomi Redmi Note 13 Pro 5G,buy,12,12,0,0,купить Xiaomi Redmi Note 13 Pro 5G,complete
+Xiaomi Redmi Note 13 Pro 5G,total,12,12,0,0,Xiaomi Redmi Note 13 Pro 5G,complete
+Xiaomi Redmi Note 13 Pro Plus,buy,12,12,0,0,купить Xiaomi Redmi Note 13 Pro Plus,complete
+Xiaomi Redmi Note 13 Pro Plus,total,12,12,0,0,Xiaomi Redmi Note 13 Pro Plus,complete
+Xiaomi Redmi Note 14,buy,12,12,0,0,купить Xiaomi Redmi Note 14,complete
+Xiaomi Redmi Note 14,total,12,12,0,0,Xiaomi Redmi Note 14,complete
+Xiaomi Redmi Note 14 Pro,buy,12,12,0,0,купить Xiaomi Redmi Note 14 Pro,complete
+Xiaomi Redmi Note 14 Pro,total,12,12,0,0,Xiaomi Redmi Note 14 Pro,complete
+Xiaomi Redmi Note 14 Pro Plus,buy,12,12,0,0,купить Xiaomi Redmi Note 14 Pro Plus,complete
+Xiaomi Redmi Note 14 Pro Plus,total,12,12,0,0,Xiaomi Redmi Note 14 Pro Plus,complete
+Xiaomi Redmi Note 14 SE 5G,buy,12,0,0,12,купить Xiaomi Redmi Note 14 SE 5G,no_data
+Xiaomi Redmi Note 14 SE 5G,total,12,6,0,6,Xiaomi Redmi Note 14 SE 5G,partial_1_8
+iQOO 13,buy,12,12,0,0,купить iQOO 13,complete
+iQOO 13,total,12,12,0,0,iQOO 13,complete
+iQOO Neo 10,buy,12,12,0,0,купить iQOO Neo 10,complete
+iQOO Neo 10,total,12,12,0,0,iQOO Neo 10,complete
+iQOO Neo 10R,buy,12,12,0,0,купить iQOO Neo 10R,complete
+iQOO Neo 10R,total,12,12,0,0,iQOO Neo 10R,complete
+iQOO Neo 9 Pro 5G,buy,12,0,0,12,купить iQOO Neo 9 Pro 5G,no_data
+iQOO Neo 9 Pro 5G,total,12,12,0,0,iQOO Neo 9 Pro 5G,complete
+iQOO Z10 5G,buy,12,8,0,4,купить iQOO Z10 5G,partial_1_8
+iQOO Z10 5G,total,12,9,0,3,iQOO Z10 5G,partial_9_11
+iQOO Z10 Lite,buy,12,7,0,5,купить iQOO Z10 Lite,partial_1_8
+iQOO Z10 Lite,total,12,7,0,5,iQOO Z10 Lite,partial_1_8
+iQOO Z10 Lite 5G,buy,12,0,0,12,купить iQOO Z10 Lite 5G,no_data
+iQOO Z10 Lite 5G,total,12,7,0,5,iQOO Z10 Lite 5G,partial_1_8
+iQOO Z10R,buy,12,6,0,6,купить iQOO Z10R,partial_1_8
+iQOO Z10R,total,12,9,0,3,iQOO Z10R,partial_9_11
+iQOO Z10x,buy,12,9,0,3,купить iQOO Z10x,partial_9_11
+iQOO Z10x,total,12,12,0,0,iQOO Z10x,complete
+iQOO Z10x 5G,buy,12,1,0,11,купить iQOO Z10x 5G,partial_1_8
+iQOO Z10x 5G,total,12,9,0,3,iQOO Z10x 5G,partial_9_11
+iQOO Z9 Lite 5G,buy,12,0,0,12,купить iQOO Z9 Lite 5G,no_data
+iQOO Z9 Lite 5G,total,12,11,0,1,iQOO Z9 Lite 5G,partial_9_11
+iQOO Z9s,buy,12,8,0,4,купить iQOO Z9s,partial_1_8
+iQOO Z9s,total,12,12,0,0,iQOO Z9s,complete
+iQOO Z9s 5G,buy,12,0,0,12,купить iQOO Z9s 5G,no_data
+iQOO Z9s 5G,total,12,7,0,5,iQOO Z9s 5G,partial_1_8
+iQOO Z9s Pro,buy,12,7,0,5,купить iQOO Z9s Pro,partial_1_8
+iQOO Z9s Pro,total,12,12,0,0,iQOO Z9s Pro,complete
+iQOO Z9s Pro 5G,buy,12,0,0,12,купить iQOO Z9s Pro 5G,no_data
+iQOO Z9s Pro 5G,total,12,2,0,10,iQOO Z9s Pro 5G,partial_1_8
+itel A50,buy,12,1,0,11,купить itel A50,partial_1_8
+itel A50,total,12,12,0,0,itel A50,complete
+itel A50C,buy,12,0,0,12,купить itel A50C,no_data
+itel A50C,total,12,1,0,11,itel A50C,partial_1_8
+itel A70 4G,buy,12,0,0,12,купить itel A70 4G,no_data
+itel A70 4G,total,12,2,0,10,itel A70 4G,partial_1_8
+itel A90,buy,12,0,0,12,купить itel A90,no_data
+itel A90,total,12,11,0,1,itel A90,partial_9_11
+itel A90 Limited,buy,12,0,0,12,купить itel A90 Limited,no_data
+itel A90 Limited,total,12,0,0,12,itel A90 Limited,no_data
+itel A95 5G,buy,12,0,0,12,купить itel A95 5G,no_data
+itel A95 5G,total,12,2,0,10,itel A95 5G,partial_1_8
+itel P55 5G,buy,12,1,0,11,купить itel P55 5G,partial_1_8
+itel P55 5G,total,12,12,0,0,itel P55 5G,complete
+itel S24,buy,12,12,0,0,купить itel S24,complete
+itel S24,total,12,12,0,0,itel S24,complete
+itel Zeno 10,buy,12,0,0,12,купить itel Zeno 10,no_data
+itel Zeno 10,total,12,6,0,6,itel Zeno 10,partial_1_8
+itel Zeno 5G,buy,12,0,0,12,купить itel Zeno 5G,no_data
+itel Zeno 5G,total,12,4,0,8,itel Zeno 5G,partial_1_8
